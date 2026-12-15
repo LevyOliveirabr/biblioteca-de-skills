@@ -5,6 +5,9 @@ Levy aprovou. Cada skill nasceu de um post real (X, Instagram etc.),
 foi analisada, testada de verdade e só entrou aqui depois do teste
 funcionar e o Levy aprovar.
 
+**Nunca usou? Comece pelo [COMECE-AQUI.md](COMECE-AQUI.md)** — guia
+simples, sem precisar saber programar nem ter conta no GitHub.
+
 ## Como funciona o fluxo
 
 1. **Post** — o Levy traz um post prometendo alguma técnica ou ferramenta.

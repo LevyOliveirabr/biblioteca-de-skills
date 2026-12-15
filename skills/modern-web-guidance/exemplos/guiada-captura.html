@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Comande a IA em 7 Dias — Trilha gratuita</title>
+<style>
+  :root {
+    --fundo: oklch(18% 0.04 255);
+    --texto: oklch(95% 0.01 240);
+    --suave: oklch(80% 0.03 250);
+    --acento: oklch(78% 0.14 205);
+    --botao: oklch(55% 0.11 215);
+    --erro: oklch(50% 0.19 27);
+    --ok: oklch(52% 0.14 150);
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+    background: var(--fundo); color: var(--texto);
+    min-block-size: 100dvh;
+  }
+  .wrap {
+    container-type: inline-size;
+    max-inline-size: 1100px; margin-inline: auto;
+    padding: clamp(1.25rem, 4vw, 3rem);
+    display: grid; grid-template-columns: 1fr 25rem; gap: clamp(1.5rem, 5vw, 3rem);
+    align-items: center; min-block-size: 100dvh;
+  }
+  @container (max-width: 52rem) {
+    .wrap { grid-template-columns: 1fr; }
+  }
+  .tag { color: var(--acento); font-weight: 700; letter-spacing: .14em; font-size: .8rem; text-transform: uppercase; }
+  h1 { font-size: clamp(2.1rem, 1.2rem + 4.5vw, 3.4rem); line-height: 1.05; text-wrap: balance; margin-block: 1rem; }
+  h1 span { color: var(--acento); }
+  .sub { font-size: 1.15rem; line-height: 1.55; color: var(--suave); text-wrap: pretty; }
+  ul { margin: 1.5rem 0 0 1.2rem; line-height: 2; color: oklch(88% 0.02 245); }
+  .card { background: #fff; color: oklch(20% 0.04 255); border-radius: 1rem; padding: 2rem; }
+  .card h2 { font-size: 1.5rem; margin-bottom: .5rem; text-wrap: balance; }
+  .card p { color: oklch(38% 0.03 255); margin-bottom: 1.25rem; line-height: 1.5; }
+  label { display: block; font-weight: 700; margin: .9rem 0 .35rem; font-size: .9rem; }
+  input {
+    inline-size: 100%; padding: .8rem; font-size: 1rem;
+    border: 2px solid oklch(78% 0.03 255); border-radius: .5rem;
+    accent-color: var(--botao);
+  }
+  input:user-invalid { border-color: var(--erro); background: oklch(95% 0.03 27); }
+  input:required:user-valid { border-color: var(--ok); }
+  .msg { display: none; color: var(--erro); font-size: .85rem; margin-top: .3rem; }
+  input:user-invalid + .msg { display: block; }
+  :focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
+  button {
+    inline-size: 100%; margin-top: 1.4rem; padding: .95rem; border: 0;
+    border-radius: .5rem; background: var(--botao); color: #fff;
+    font-size: 1.05rem; font-weight: 700; cursor: pointer;
+  }
+  .nota { font-size: .8rem; color: oklch(45% 0.03 255); text-align: center; margin-top: .9rem; }
+  details { margin-top: 1.2rem; color: var(--suave); line-height: 1.6; }
+  summary { cursor: pointer; font-weight: 700; color: var(--texto); }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <section aria-labelledby="titulo">
+    <p class="tag">Trilha gratuita · 7 dias · 15 min/dia</p>
+    <h1 id="titulo">Não compete com a IA. <span>Comanda ela.</span></h1>
+    <p class="sub">Aprenda do zero, passo a passo, a delegar, automatizar e criar agentes na sua profissão — em português, na prática.</p>
+    <ul>
+      <li>Dia 1: seu primeiro comando que economiza tempo</li>
+      <li>Dias 2–4: delegar tarefas da sua profissão</li>
+      <li>Dias 5–7: automatizar e montar seu primeiro agente</li>
+    </ul>
+    <details>
+      <summary>Preciso saber programar?</summary>
+      <p>Não. A trilha começa do zero e usa linguagem do dia a dia da sua profissão.</p>
+    </details>
+  </section>
+  <section class="card" aria-labelledby="form-titulo">
+    <h2 id="form-titulo">Entrar na trilha gratuita</h2>
+    <p>Deixe seu nome e e-mail para receber o Dia 1.</p>
+    <form id="form">
+      <label for="nome">Nome</label>
+      <input id="nome" name="nome" type="text" autocomplete="name" required
+             aria-invalid="false" data-error="nome-msg" enterkeyhint="next">
+      <p class="msg" id="nome-msg"><span role="img" aria-label="Erro">⚠</span> Informe seu nome.</p>
+      <label for="email">E-mail</label>
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required
+             aria-invalid="false" data-error="email-msg" enterkeyhint="send">
+      <p class="msg" id="email-msg"><span role="img" aria-label="Erro">⚠</span> Informe um e-mail válido.</p>
+      <button type="submit">Quero o Dia 1 grátis</button>
+      <p class="nota">Sem spam. Saia quando quiser.</p>
+    </form>
+    <p id="aviso" aria-live="polite" class="nota"></p>
+  </section>
+</main>
+<script>
+  // Ponte ARIA: :user-invalid é visual; sincronizar aria-invalid/describedby.
+  const form = document.getElementById('form');
+  const aviso = document.getElementById('aviso');
+  function sync(input) {
+    const invalido = input.matches(':user-invalid');
+    input.setAttribute('aria-invalid', String(invalido));
+    if (invalido) input.setAttribute('aria-describedby', input.dataset.error);
+    else input.removeAttribute('aria-describedby');
+    return invalido;
+  }
+  form.querySelectorAll('input').forEach((input) => {
+    input.addEventListener('blur', () => {
+      if (sync(input)) {
+        const texto = document.getElementById(input.dataset.error).textContent.trim();
+        setTimeout(() => { aviso.textContent = texto; }, 120);
+      }
+    });
+    input.addEventListener('input', () => sync(input));
+  });
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const invalidos = [...form.querySelectorAll('input')].filter(sync);
+    if (invalidos.length) { invalidos[0].focus(); return; }
+    aviso.textContent = 'Inscrição registrada (teste).';
+  });
+</script>
+</body>
+</html>

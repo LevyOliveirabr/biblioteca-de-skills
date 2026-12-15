@@ -38,6 +38,7 @@ simples, sem precisar saber programar nem ter conta no GitHub.
 | [anuncio-animado-minha-voz](skills/anuncio-animado-minha-voz/MANUAL.md) | Anúncio animado vertical por código (Remotion) com a voz clonada do Levy e avatar opcional, variações por profissão via JSON | Post do @0xCarrera (X), 14 repos de motion design por código | Testada e aprovada em 13/12/2026 |
 | [vox-explainer](skills/vox-explainer/MANUAL.md) | Vídeo explicativo documental/colagem estilo Vox, 100% em código, uma frase por cena com legenda e trilha de impactos | Reel do @wellpires.ai, skill de Charlie Hills (MIT) | Testada e aprovada em 14/12/2026 |
 | [loop-honesto](skills/loop-honesto/MANUAL.md) | Roteiro curto em 4 passos — risco real, pergunta específica, finta honesta, fechamento com entrega — sem clickbait | Reel do @heliocosta.jr (Story Loop), método recriado próprio | Testada e aprovada em 15/12/2026 |
+| [modern-web-guidance](skills/modern-web-guidance/MANUAL.md) | Skill de apoio: guias modernos de plataforma web para página/espaço de uso real, telemetria desligada e versão fixada | Reel do @lowcodepedro, projeto GoogleChrome (Apache 2.0/CC BY 4.0) | Testada e aprovada em 15/12/2026 |
 
 ## Regras
 

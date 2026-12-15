@@ -75,7 +75,74 @@ Pronto: a IA passa a seguir o método da skill e te guia no processo.
 
 Você não precisa de conta no GitHub para baixar.
 
-## 6. Regras simples
+## 6. Instalar no Claude (para a skill ficar salva na sua conta)
+
+Faça no computador, uma skill de cada vez:
+
+1. Baixe a biblioteca pelo botão verde **Code → Download ZIP** e
+   descompacte.
+2. Abra a pasta `skills` e escolha a pasta da skill, por exemplo
+   `poster-vivo-3d`. Não renomeie a pasta.
+3. Compacte **a pasta inteira** em ZIP:
+   - Windows: botão direito na pasta → **Enviar para → Pasta
+     compactada**.
+   - Mac: clique com Control na pasta → **Comprimir**.
+   - Não compacte só os arquivos soltos de dentro; o ZIP precisa
+     conter a pasta da skill, com o `SKILL.md` dentro dela.
+4. Entre em claude.ai e, se aparecer a opção, ligue **Configurações
+   → Capacidades → Execução de código e criação de arquivos**.
+5. Abra **Personalizar → Habilidades** (em inglês, **Customize →
+   Skills**).
+6. Clique em **+**, depois em **Criar habilidade** e escolha
+   **Fazer upload de uma habilidade**.
+7. Selecione o ZIP da skill e confira se ela aparece na lista,
+   ligada.
+8. Abra uma conversa nova e peça algo que use a skill, por exemplo:
+   "Use a skill poster-vivo-3d e me guie como iniciante."
+9. Repita para as outras skills, um ZIP por vez.
+
+Se o upload der erro, confira nesta ordem: o ZIP contém a pasta (e
+não arquivos soltos), o nome da pasta não foi alterado e o arquivo
+`SKILL.md` está dentro dela.
+
+## 7. Usar no Muse (sem instalar)
+
+No Muse não precisa instalar ZIP. O caminho é colar o método na
+conversa:
+
+1. Abra uma conversa nova no Muse.
+2. Cole o link da biblioteca e peça:
+   "Abra esta biblioteca, leia o COMECE-AQUI e o MANUAL da skill
+   [nome da skill] e me guie passo a passo como iniciante, uma
+   pergunta de cada vez: https://github.com/LevyOliveirabr/biblioteca-de-skills"
+3. Se o Muse não conseguir abrir o link, copie o texto do arquivo
+   `PROMPT-PARA-OUTRA-IA.md` da skill e cole na conversa, como no
+   passo 4 deste guia.
+4. Mande a foto, o vídeo ou o texto que ele pedir e siga as
+   perguntas.
+
+## 8. Onde estão as instruções de cada skill
+
+Para cada skill são sempre os mesmos três arquivos, dentro da pasta
+dela em `skills/`:
+
+- `MANUAL.md` — explicação para você, em linguagem simples.
+- `PROMPT-PARA-OUTRA-IA.md` — texto pronto para colar em qualquer IA.
+- `SKILL.md` — instruções completas que a IA segue (é o arquivo que
+  o Claude usa na instalação).
+
+Links diretos dos manuais:
+
+- Vídeo com IA — Padrão:
+  https://github.com/LevyOliveirabr/biblioteca-de-skills/blob/main/skills/video-com-ia-padrao/MANUAL.md
+- Pôster Vivo 3D:
+  https://github.com/LevyOliveirabr/biblioteca-de-skills/blob/main/skills/poster-vivo-3d/MANUAL.md
+- Anúncio Animado com Minha Voz:
+  https://github.com/LevyOliveirabr/biblioteca-de-skills/blob/main/skills/anuncio-animado-minha-voz/MANUAL.md
+- Vox Explainer:
+  https://github.com/LevyOliveirabr/biblioteca-de-skills/blob/main/skills/vox-explainer/MANUAL.md
+
+## 9. Regras simples
 
 - Você pode ler, baixar e usar as skills. Não consegue alterar a
   biblioteca do Levy — e não precisa.

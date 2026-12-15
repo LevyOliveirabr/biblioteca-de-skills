@@ -1,6 +1,6 @@
 ---
 name: video-com-ia-padrao
-description: Transcreve, limpa a fala, usa auto-editor local calibrado para primeiro corte de pausas e MediaPipe para reenquadramento pelo rosto e zona segura de legenda, corta cenas e transforma qualquer vídeo com IA mantendo rosto, gestos, lábios e voz original. Use ao receber vídeo para editar ou transformar.
+description: Edita e transforma qualquer vídeo com IA: transcreve, limpa a fala e pausas, reenquadra pelo rosto, legenda e mantém voz, gestos e lábios. Use ao receber vídeo para editar.
 ---
 
 # Vídeo com IA — Padrão para Qualquer Vídeo

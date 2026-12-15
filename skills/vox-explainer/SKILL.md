@@ -1,6 +1,6 @@
 ---
 name: vox-explainer
-description: Vídeo explicativo documental/colagem estilo Vox, 100% em código (HTML/canvas), vertical 1080x1920, com roteiro de uma frase por cena, legenda legível e trilha com impactos. Use para explicar uma ideia, produto ou processo em 30-60s sem depender de foto.
+description: Vídeo explicativo estilo Vox em código, vertical 1080x1920, uma frase por cena com legenda e trilha. Use para explicar ideia, produto ou processo em 30-60s.
 ---
 
 # Vox Explainer — Vídeo Explicativo em Código

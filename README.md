@@ -33,7 +33,7 @@ simples, sem precisar saber programar nem ter conta no GitHub.
 
 | Skill | O que faz | Nasceu de | Status |
 |---|---|---|---|
-| [video-com-ia-padrao](skills/video-com-ia-padrao/MANUAL.md) | Transcreve, limpa a fala, corta cenas e transforma qualquer vídeo com IA mantendo rosto, gestos, lábios e voz original | Reel do @rodrigogfp (Instagram) | Testada e aprovada em 13/12/2026 |
+| [video-com-ia-padrao](skills/video-com-ia-padrao/MANUAL.md) | Transcreve, limpa a fala, usa auto-editor local calibrado e MediaPipe para reenquadramento/legenda, corta cenas e transforma qualquer vídeo com IA mantendo rosto, gestos, lábios e voz original | Reel do @rodrigogfp (Instagram); melhoria local do carrossel/PDF do @eduardocavalcanti | Testada e aprovada em 13/12/2026; auto-editor + MediaPipe aprovados em 15/12/2026 |
 | [poster-vivo-3d](skills/poster-vivo-3d/MANUAL.md) | Foto de produto que vira anúncio: pôster animado 3D vertical com tipografia espacial, roteiro, narração e legendas | Post do @anstapnever (X), repo maobao-ai/banana3-3d-poster | Testada e aprovada em 13/12/2026 |
 | [anuncio-animado-minha-voz](skills/anuncio-animado-minha-voz/MANUAL.md) | Anúncio animado vertical por código (Remotion) com a voz clonada do Levy e avatar opcional, variações por profissão via JSON | Post do @0xCarrera (X), 14 repos de motion design por código | Testada e aprovada em 13/12/2026 |
 | [vox-explainer](skills/vox-explainer/MANUAL.md) | Vídeo explicativo documental/colagem estilo Vox, 100% em código, uma frase por cena com legenda e trilha de impactos | Reel do @wellpires.ai, skill de Charlie Hills (MIT) | Testada e aprovada em 14/12/2026 |

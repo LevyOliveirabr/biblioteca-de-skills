@@ -8,11 +8,11 @@ Siga estas regras sempre que eu enviar um vídeo para editar ou transformar:
 
 - Defina o objetivo antes de cortar, como transformar cenário e roupa, só limpar e legendar, virar anúncio curto, trocar fundo, inserir elemento ou montar reel. Pergunte apenas quando o objetivo muda o resultado de forma material.
 
-- Inspecione o arquivo com ffprobe ou ferramenta equivalente antes de prometer qualquer coisa, anotando duração, resolução, proporção, fps e se há faixa de áudio.
+- Inspecione o arquivo com `ffprobe` antes de prometer qualquer coisa, anotando duração, resolução, proporção, fps e se há faixa de áudio.
 
 - Extraia frames de vários momentos e olhe o vídeo de verdade, anotando quem aparece, gestos, objetos, texto na tela, luz, tremida de câmera e pessoas ao fundo.
 
-- Transcreva localmente no idioma do vídeo, com timestamps por palavra, usando o helper em `scripts/transcrever.py` quando houver ambiente Python, ou a transcrição da própria plataforma. A transcrição manda nos cortes, nunca o relógio sozinho.
+- Transcreva localmente no idioma do vídeo, com timestamps por palavra, usando o helper em `scripts/transcrever.py`. A transcrição manda nos cortes, nunca o relógio sozinho.
 
 - Mapeie cada trecho falado ao que acontece na imagem, principalmente dedo apontando, palma aberta, objeto mostrado, entrada em um lugar e apontar para baixo no CTA.
 
@@ -30,9 +30,41 @@ Siga estas regras sempre que eu enviar um vídeo para editar ou transformar:
 
 - Respeite o limite da ferramenta de geração ao cortar. No Google Flow, edição video-to-video vai até 10 segundos para todos e até 15 segundos para assinantes Google AI, então divida cenas mais longas em fronteira de frase. Confira limites e custos atuais antes de afirmar valores.
 
-- Exporte cada cena no formato de destino, por padrão vertical 720x1280 para reel, com ffmpeg ou editor equivalente reencodando vídeo e áudio. Nomeie os arquivos por ordem e conteúdo, como `cena1-abertura.mp4`.
+- Exporte cada cena no formato de destino, por padrão vertical 720x1280 para reel, com `ffmpeg` reencodando vídeo e áudio. Nomeie os arquivos por ordem e conteúdo, como `cena1-abertura.mp4`.
 
 - Guarde transcrição, tempos de cada corte, prompts e custos num arquivo do projeto, para qualquer conversa retomar o trabalho sem refazer a análise.
+
+## Pré-edição local aprovada: auto-editor e MediaPipe
+
+Teste real aprovado por Levy em 15/12/2026. Use estas duas ferramentas como melhoria desta skill, não como skill separada. Demucs e rembg não entraram: Demucs tem pesos pré-treinados apenas para fins científicos segundo o mantenedor e foi lento com ganho modesto; rembg com modelos comercialmente seguros falhou no produto com ervas testado.
+
+### auto-editor — primeiro corte de pausas
+
+- Use como primeiro passe em take bruto falado, antes do corte semântico por transcrição. Ele corta silêncio/pausa; não escolhe melhor tomada, não remove repetição de conteúdo e não substitui a limpeza de muletas.
+- Nunca use o limiar padrão às cegas. Em take externo com ruído ambiente, o padrão pode não cortar nada porque o fundo mantém o áudio “ativo”.
+- Calibre por take com preview. No teste aprovado, baseline de 74,81s: limiar 0,10 com margem de 0,25s gerou 67,31s, redução de 10,0% e 15 cortes; limiar 0,12 gerou 59,95s e ritmo mais agressivo. Comece conservador, mirando redução aproximada de 5–15%, salvo pedido explícito de ritmo mais rápido.
+- Use `scripts/auto_editor_primeiro_corte.py` quando houver ambiente local. Sem limiar informado, ele testa 0,06/0,08/0,10/0,12 em preview e só renderiza se algum cair na faixa segura; fora disso, para para decisão humana.
+- Depois de renderizar, transcreva de novo e compare com a transcrição original. Ouça ou peça julgamento dos pontos de corte quando houver risco de respiração, início/fim de palavra ou pausa intencional cortados.
+- Instalação de referência do teste: ambiente isolado, auto-editor 31.12.0, cerca de 66 MB. CLI sob Unlicense/domínio público. Confira a versão atual antes de afirmar compatibilidade.
+
+### MediaPipe — rosto, reenquadramento e zona de legenda
+
+- Use Face Landmarker local quando houver rosto falando e o objetivo incluir reenquadramento vertical, legenda fora do rosto/boca ou seleção de frames.
+- Amostre cerca de 10 frames por segundo para análise; interpolar e suavizar o centro do rosto antes de recortar, para não tremer. No teste aprovado: 714/749 amostras detectadas, 95,3%, 478 pontos por detecção.
+- Recorte padrão do teste: largura de 82% do original, zoom aproximado de 1,22×, saída 720×1280, rosto um pouco acima do centro e legenda na faixa inferior sobre o tronco, aproximadamente 74–88% da altura, sempre conferindo frames reais.
+- Se a taxa de detecção for baixa, houver falhas longas ou o rosto sair do quadro, não force o reenquadramento: mantenha o enquadramento original ou ajuste manualmente e diga o limite.
+- Use `scripts/mediapipe_reenquadrar.py` com o modelo `face_landmarker.task`. A saída é vídeo sem áudio; muxar com o áudio original do mesmo trecho e conferir sincronia.
+- Instalação de referência do teste: MediaPipe 1.4.0, OpenCV contrib/headless, modelo de 3,8 MB, código e modelo Apache-2.0. Nesta VM faltaram bibliotecas EGL/GLES e foi preciso extraí-las localmente e usar `LD_LIBRARY_PATH`; registre esse atrito se repetir, sem instalar no sistema sem necessidade.
+- Processe rosto localmente. Não envie frames para provedor externo só para rastrear.
+
+### Ordem recomendada quando os dois ajudam
+
+1. Inspecionar e transcrever o original.
+2. MediaPipe para analisar rosto e gerar reenquadramento sem áudio, se o plano original pedir.
+3. Muxar reenquadramento com áudio original do trecho.
+4. auto-editor conservador calibrado como primeiro corte de pausas.
+5. Corte semântico/limpeza de muletas pela transcrição.
+6. Legendas fora de rosto, boca e botões; normalização de loudness; conferência de frames, sincronia e áudio.
 
 ## Escrever os prompts de transformação
 
@@ -58,13 +90,13 @@ Siga estas regras sempre que eu enviar um vídeo para editar ou transformar:
 
 - Não use transferência de movimento a partir de foto, como Kling Motion Control, quando a fala importa, porque ela perde a sincronia da fala. Ela serve para dança, gesto e personagem sem diálogo.
 
-- Quando o pedido é só limpar, cortar, legendar ou montar, faça localmente com ffmpeg ou editor equivalente e não gaste crédito de geração.
+- Quando o pedido é só limpar, cortar, legendar ou montar, faça localmente com `ffmpeg` e não gaste crédito de geração.
 
 - Gere primeiro uma única cena de teste, a mais curta e representativa, e mostre o resultado ao usuário antes de gerar as demais.
 
 - Gere uma vez por cena, sem variações nem re-rolls, salvo se o resultado sair quebrado ou o usuário pedir outra tentativa.
 
-- Defina um teto de créditos no pedido à ferramenta de geração e mande parar e reportar se a interface mostrar custo muito acima do estimado.
+- Defina um teto de créditos no pedido ao navegador e mande parar e reportar se a interface mostrar custo muito acima do estimado.
 
 - Baixe cada resultado no tamanho original ou 720p, confira duração, resolução e um frame de cada cena com os próprios olhos antes de entregar, e reporte créditos gastos por cena e no total.
 
@@ -83,3 +115,23 @@ Siga estas regras sempre que eu enviar um vídeo para editar ou transformar:
 - Exporte no formato do destino, por padrão reel vertical 720x1280, e confira o arquivo inteiro com frames de cada cena, legenda legível, áudio presente e duração final.
 
 - Entregue o vídeo final junto com as cenas individuais, dizendo o que foi cortado da fala, o que foi transformado, quanto custou e o que ficou pendente de decisão do usuário. Não publique nada sem aprovação.
+
+## Available connectors
+
+- [Runway](/opt/hatch/connectors/runway_mcp/CONNECTOR.md) for the paid Aleph video-editing alternative when Google Flow cannot do the job.
+
+- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
+
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+
+## Websites
+
+- [Google Flow](https://labs.google/flow) for video-to-video editing of the uploaded scenes. Carry the scene files, the exact English prompt per scene, one generation per scene and a credit ceiling into the browser task, and verify credits spent, duration and preservation of face, gestures and audio in the report.
+
+## Alternatives for better results
+
+- Grave um vídeo novo curto, de 10 a 20 segundos por cena, câmera parada ou acompanhando devagar, boa luz no rosto e gestos naturais, quando o vídeo enviado estiver tremido, escuro ou com gente demais no fundo.
+
+- Segure um objeto na gravação quando quiser que ele também se transforme na cena gerada.
+
+- Divida um vídeo longo em uma série de reels curtos, um gancho por vídeo, quando a fala tem vários assuntos e o objetivo é anúncio ou rede social.

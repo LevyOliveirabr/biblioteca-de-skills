@@ -29,7 +29,7 @@ do Levy. É como olhar uma prateleira sem tirar os livros do lugar.
 
 ## 3. Escolha uma skill
 
-Hoje são 4 skills aprovadas:
+Hoje são 5 skills aprovadas:
 
 1. **Vídeo com IA — Padrão** (`skills/video-com-ia-padrao`) — você
    manda um vídeo seu e a IA transforma o cenário mantendo seu rosto,
@@ -40,6 +40,8 @@ Hoje são 4 skills aprovadas:
    — anúncio animado por código, narrado com voz clonada.
 4. **Vox Explainer** (`skills/vox-explainer`) — vídeo explicativo
    feito em código, cena a cena.
+5. **Loop Honesto** (`skills/loop-honesto`) — roteiro curto que
+   segura a atenção em 4 passos, sem clickbait.
 
 Não tente usar todas de uma vez. Escolha a que resolve o que você
 quer fazer agora.
@@ -141,6 +143,8 @@ Links diretos dos manuais:
   https://github.com/LevyOliveirabr/biblioteca-de-skills/blob/main/skills/anuncio-animado-minha-voz/MANUAL.md
 - Vox Explainer:
   https://github.com/LevyOliveirabr/biblioteca-de-skills/blob/main/skills/vox-explainer/MANUAL.md
+- Loop Honesto:
+  https://github.com/LevyOliveirabr/biblioteca-de-skills/blob/main/skills/loop-honesto/MANUAL.md
 
 ## 9. Regras simples
 

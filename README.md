@@ -1,1 +1,43 @@
-# biblioteca-de-skills
+# Biblioteca de Skills do Levy
+
+Repositório público com as skills (métodos reutilizáveis para IA) que o
+Levy aprovou. Cada skill nasceu de um post real (X, Instagram etc.),
+foi analisada, testada de verdade e só entrou aqui depois do teste
+funcionar e o Levy aprovar.
+
+## Como funciona o fluxo
+
+1. **Post** — o Levy traz um post prometendo alguma técnica ou ferramenta.
+2. **Análise** — separamos o que é verdade do que é exagero de embalagem,
+   indo direto à fonte quando possível.
+3. **Teste real** — montamos um teste prático com as melhores ferramentas
+   disponíveis. Análise sem teste não fecha decisão.
+4. **Veredito do Levy** — se o teste funciona e ele aprova, vira skill
+   nesta biblioteca, com manual próprio e fonte registrada.
+5. **Descartado também fica registrado** — post que não funcionou entra em
+   `fontes/` como testado e descartado, para não testar de novo à toa.
+
+## Estrutura
+
+- `skills/<nome-da-skill>/` — uma pasta por skill, com `SKILL.md`,
+  `MANUAL.md`, `references/` e `scripts/` quando houver.
+- `fontes/` — registro de cada post analisado: link, autor, data, o que
+  prometia, o que era verdade, o que foi testado e o veredito.
+- `MANUAL-GERAL.md` — como criar uma skill nova a partir de um post, como
+  instalar uma skill em outra IA e o padrão de qualidade.
+
+## Índice de skills
+
+| Skill | O que faz | Nasceu de | Status |
+|---|---|---|---|
+| [video-com-ia-padrao](skills/video-com-ia-padrao/MANUAL.md) | Transcreve, limpa a fala, corta cenas e transforma qualquer vídeo com IA mantendo rosto, gestos, lábios e voz original | Reel do @rodrigogfp (Instagram) | Testada e aprovada em 13/12/2026 |
+| [poster-vivo-3d](skills/poster-vivo-3d/MANUAL.md) | Foto de produto que vira anúncio: pôster animado 3D vertical com tipografia espacial, roteiro, narração e legendas | Post do @anstapnever (X), repo maobao-ai/banana3-3d-poster | Testada e aprovada em 13/12/2026 |
+| [anuncio-animado-minha-voz](skills/anuncio-animado-minha-voz/MANUAL.md) | Anúncio animado vertical por código (Remotion) com a voz clonada do Levy e avatar opcional, variações por profissão via JSON | Post do @0xCarrera (X), 14 repos de motion design por código | Testada e aprovada em 13/12/2026 |
+| [vox-explainer](skills/vox-explainer/MANUAL.md) | Vídeo explicativo documental/colagem estilo Vox, 100% em código, uma frase por cena com legenda e trilha de impactos | Reel do @wellpires.ai, skill de Charlie Hills (MIT) | Testada e aprovada em 14/12/2026 |
+
+## Regras
+
+- Só entra skill testada de verdade e aprovada pelo Levy.
+- Toda skill tem fonte registrada em `fontes/`.
+- Toda skill nova ou mudança de status atualiza este repositório e o
+  espaço "Biblioteca de Skills" no Muse, juntos.

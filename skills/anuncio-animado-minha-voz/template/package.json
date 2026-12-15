@@ -1,0 +1,20 @@
+{
+  "name": "teste-motion-design",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Template reutilizável de reel vertical do Comandante de IA (Remotion + Rough.js)",
+  "scripts": {
+    "render:contador": "remotion render src/index.jsx ReelComandante out/reel-contador.mp4 --props=variants/contador.json --codec=h264",
+    "render:licitacao": "remotion render src/index.jsx ReelComandante out/reel-assistente-licitacao.mp4 --props=variants/assistente-licitacao.json --codec=h264",
+    "studio": "remotion studio src/index.jsx",
+    "render:contador-20s": "remotion render src/index.jsx ReelComandante out/reel-contador-20s-mudo.mp4 --props=variants/contador-20s.json --codec=h264",
+    "render:licitacao-20s": "remotion render src/index.jsx ReelComandante out/reel-assistente-licitacao-20s-mudo.mp4 --props=variants/assistente-licitacao-20s.json --codec=h264"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549",
+    "roughjs": "^4.6.6"
+  }
+}

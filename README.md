@@ -40,6 +40,21 @@ simples, sem precisar saber programar nem ter conta no GitHub.
 | [loop-honesto](skills/loop-honesto/MANUAL.md) | Roteiro curto em 4 passos — risco real, pergunta específica, finta honesta, fechamento com entrega — sem clickbait | Reel do @heliocosta.jr (Story Loop), método recriado próprio | Testada e aprovada em 15/12/2026 |
 | [modern-web-guidance](skills/modern-web-guidance/MANUAL.md) | Skill de apoio: guias modernos de plataforma web para página/espaço de uso real, telemetria desligada e versão fixada | Reel do @lowcodepedro, projeto GoogleChrome (Apache 2.0/CC BY 4.0) | Testada e aprovada em 15/12/2026 |
 
+## Testados e guardados como referência
+
+Não são skills aprovadas e não têm conversa de execução. Ficam
+registrados para revisitar sem retestar do zero:
+
+- **Game-Anything** (reel do @radaropensource, Caso 004, 15/12/2026)
+  — agente que transforma tema em jogo de navegador; projeto novo e
+  pesado, sem prova independente. Esqueleto de jogo testado e
+  reutilizável guardado em
+  [fontes/radaropensource-game-anything.md](fontes/radaropensource-game-anything.md).
+- **Papercraft** e **One Take** (Caso 001, 14/12/2026) — testados e
+  descartados: render pesado nesta máquina e licença não comercial,
+  respectivamente. Veredito em
+  [fontes/wellpires-motion-skills.md](fontes/wellpires-motion-skills.md).
+
 ## Regras
 
 - Só entra skill testada de verdade e aprovada pelo Levy.

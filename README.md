@@ -54,6 +54,11 @@ registrados para revisitar sem retestar do zero:
   descartados: render pesado nesta máquina e licença não comercial,
   respectivamente. Veredito em
   [fontes/wellpires-motion-skills.md](fontes/wellpires-motion-skills.md).
+- **Instagram Agent Skill** (reel do @devaprender, Caso 005,
+  15/12/2026) — recorte ig-viral/ig-audit/ig-profile/ig-human
+  testado e descartado por decisão do Levy: não adaptar e não
+  guardar como referência. Registro em
+  [fontes/devaprender-instagram-agent-skill.md](fontes/devaprender-instagram-agent-skill.md).
 
 ## Regras
 

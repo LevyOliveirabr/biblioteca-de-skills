@@ -40,6 +40,7 @@ simples, sem precisar saber programar nem ter conta no GitHub.
 | [loop-honesto](skills/loop-honesto/MANUAL.md) | Roteiro curto em 4 passos — risco real, pergunta específica, finta honesta, fechamento com entrega — sem clickbait | Reel do @heliocosta.jr (Story Loop), método recriado próprio | Testada e aprovada em 15/12/2026 |
 | [modern-web-guidance](skills/modern-web-guidance/MANUAL.md) | Skill de apoio: guias modernos de plataforma web para página/espaço de uso real, telemetria desligada e versão fixada | Reel do @lowcodepedro, projeto GoogleChrome (Apache 2.0/CC BY 4.0) | Testada e aprovada em 15/12/2026 |
 | [protocolo-de-poda](skills/protocolo-de-poda/MANUAL.md) | Skill de apoio: auditar instruções/skills e propor poda de regra velha, booster e inchaço, sem apagar sem aprovação; manual para qualquer IA | Reel do @arthurdiniztv, "Unhobbling agent harnesses" (Anthropic) | Testada e aprovada em 16/12/2026 |
+| [comunicacao-estrategica-cnv-poder](skills/comunicacao-estrategica-cnv-poder/MANUAL.md) | Conversas difíceis com CNV + leitura estratégica de poder: leitura da situação, mensagem reescrita suave/firme e estratégia, sem manipulação | Prompt que o próprio Levy trouxe | Registrada e aprovada em 16/12/2026; ainda não testada em situação real |
 
 ## Testados e guardados como referência
 

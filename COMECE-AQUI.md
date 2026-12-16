@@ -29,7 +29,7 @@ do Levy. É como olhar uma prateleira sem tirar os livros do lugar.
 
 ## 3. Escolha uma skill
 
-Hoje são 7 skills aprovadas:
+Hoje são 8 skills aprovadas:
 
 1. **Vídeo com IA — Padrão** (`skills/video-com-ia-padrao`) — você
    manda um vídeo seu e a IA transforma o cenário mantendo seu rosto,
@@ -48,6 +48,9 @@ Hoje são 7 skills aprovadas:
 7. **Protocolo de Poda** (`skills/protocolo-de-poda`) — apoio para
    auditar instruções de IA e cortar regra velha e inchaço, sem
    apagar nada sem aprovação.
+8. **Comunicação Estratégica** (`skills/comunicacao-estrategica-cnv-poder`)
+   — preparar conversa difícil com comunicação não violenta e
+   leitura de poder, sem manipulação.
 
 Não tente usar todas de uma vez. Escolha a que resolve o que você
 quer fazer agora.
@@ -155,6 +158,8 @@ Links diretos dos manuais:
   https://github.com/LevyOliveirabr/biblioteca-de-skills/blob/main/skills/modern-web-guidance/MANUAL.md
 - Protocolo de Poda:
   https://github.com/LevyOliveirabr/biblioteca-de-skills/blob/main/skills/protocolo-de-poda/MANUAL.md
+- Comunicação Estratégica:
+  https://github.com/LevyOliveirabr/biblioteca-de-skills/blob/main/skills/comunicacao-estrategica-cnv-poder/MANUAL.md
 
 ## 9. Regras simples
 

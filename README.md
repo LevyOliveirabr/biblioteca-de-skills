@@ -56,6 +56,13 @@ registrados para revisitar sem retestar do zero:
   descartados: render pesado nesta máquina e licença não comercial,
   respectivamente. Veredito em
   [fontes/wellpires-motion-skills.md](fontes/wellpires-motion-skills.md).
+- **Recorte Estúdio de Vídeo Curto** (post no X de Yuanye, Caso 007,
+  17/12/2026) — Cinematic Video Master, Motion Design LottieFiles e
+  librosa testados; ganho de direção provado, mas os princípios já
+  cabem nas skills de vídeo existentes. Guardado tudo como
+  referência, sem skill nova, por decisão do Levy: já temos muita
+  coisa, manter no simples. Registro em
+  [fontes/yuanye-estudio-video-curto.md](fontes/yuanye-estudio-video-curto.md).
 - **Instagram Agent Skill** (reel do @devaprender, Caso 005,
   15/12/2026) — recorte ig-viral/ig-audit/ig-profile/ig-human
   testado e descartado por decisão do Levy: não adaptar e não

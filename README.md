@@ -56,6 +56,12 @@ registrados para revisitar sem retestar do zero:
   descartados: render pesado nesta máquina e licença não comercial,
   respectivamente. Veredito em
   [fontes/wellpires-motion-skills.md](fontes/wellpires-motion-skills.md).
+- **Protótipo Comentário→DM sem ManyChat** (reel do @maxcarrau.ia,
+  Caso 008, 17/12/2026) — protótipo local provado na API oficial da
+  Meta, nenhuma DM real. Guardar até ter volume, por decisão do
+  Levy; revisitar com dezenas de comentários com palavra-chave por
+  semana ou ManyChat virando custo real. Registro em
+  [fontes/maxcarrau-comentario-dm.md](fontes/maxcarrau-comentario-dm.md).
 - **Recorte Estúdio de Vídeo Curto** (post no X de Yuanye, Caso 007,
   17/12/2026) — Cinematic Video Master, Motion Design LottieFiles e
   librosa testados; ganho de direção provado, mas os princípios já

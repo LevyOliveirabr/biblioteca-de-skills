@@ -29,7 +29,7 @@ do Levy. É como olhar uma prateleira sem tirar os livros do lugar.
 
 ## 3. Escolha uma skill
 
-Hoje são 8 skills aprovadas:
+Hoje são 9 skills aprovadas:
 
 1. **Vídeo com IA — Padrão** (`skills/video-com-ia-padrao`) — você
    manda um vídeo seu e a IA transforma o cenário mantendo seu rosto,
@@ -51,6 +51,9 @@ Hoje são 8 skills aprovadas:
 8. **Comunicação Estratégica** (`skills/comunicacao-estrategica-cnv-poder`)
    — preparar conversa difícil com comunicação não violenta e
    leitura de poder, sem manipulação.
+9. **Ganchos que Param o Dedo** (`skills/ganchos-que-param-o-dedo`)
+   — criar e testar gancho forte de anúncio e reel, com critério
+   fechado antes de gastar.
 
 Não tente usar todas de uma vez. Escolha a que resolve o que você
 quer fazer agora.
@@ -160,6 +163,8 @@ Links diretos dos manuais:
   https://github.com/LevyOliveirabr/biblioteca-de-skills/blob/main/skills/protocolo-de-poda/MANUAL.md
 - Comunicação Estratégica:
   https://github.com/LevyOliveirabr/biblioteca-de-skills/blob/main/skills/comunicacao-estrategica-cnv-poder/MANUAL.md
+- Ganchos que Param o Dedo:
+  https://github.com/LevyOliveirabr/biblioteca-de-skills/blob/main/skills/ganchos-que-param-o-dedo/MANUAL.md
 
 ## 9. Regras simples
 

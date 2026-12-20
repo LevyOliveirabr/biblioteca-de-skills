@@ -41,6 +41,7 @@ simples, sem precisar saber programar nem ter conta no GitHub.
 | [modern-web-guidance](skills/modern-web-guidance/MANUAL.md) | Skill de apoio: guias modernos de plataforma web para página/espaço de uso real, telemetria desligada e versão fixada | Reel do @lowcodepedro, projeto GoogleChrome (Apache 2.0/CC BY 4.0) | Testada e aprovada em 15/12/2026 |
 | [protocolo-de-poda](skills/protocolo-de-poda/MANUAL.md) | Skill de apoio: auditar instruções/skills e propor poda de regra velha, booster e inchaço, sem apagar sem aprovação; manual para qualquer IA | Reel do @arthurdiniztv, "Unhobbling agent harnesses" (Anthropic) | Testada e aprovada em 16/12/2026 |
 | [comunicacao-estrategica-cnv-poder](skills/comunicacao-estrategica-cnv-poder/MANUAL.md) | Conversas difíceis com CNV + leitura estratégica de poder: leitura da situação, mensagem reescrita suave/firme e estratégia, sem manipulação | Prompt que o próprio Levy trouxe | Registrada e aprovada em 16/12/2026; ainda não testada em situação real |
+| [ganchos-que-param-o-dedo](skills/ganchos-que-param-o-dedo/MANUAL.md) | Criar e testar ganchos fortes: dissecar mecanismo, verdade × exagero, ângulos prontos e teste com critério prévio — exagero de forma, nunca de fato | Teste de Ganchos do Levy + sequência Toque de Axé | Registrada e aprovada em 19/12/2026; método ainda não testado de ponta a ponta |
 
 ## Testados e guardados como referência
 

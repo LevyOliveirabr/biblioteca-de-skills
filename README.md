@@ -57,6 +57,13 @@ registrados para revisitar sem retestar do zero:
   descartados: render pesado nesta máquina e licença não comercial,
   respectivamente. Veredito em
   [fontes/wellpires-motion-skills.md](fontes/wellpires-motion-skills.md).
+- **Prompt "Melhorar" — retrospectiva do Claude Code** (reel do
+  @orafaelscosta, Teste de Ideias, 21/12/2026) — referência
+  guardada, não é skill. Teste na ponte achou amostra fina (9
+  sessões orquestradas, nenhum trabalho interativo); aguardando o
+  Levy rodar no Claude Code dele e trazer o relatório. Prompt
+  corrigido completo e estado do teste em
+  [fontes/orafaelscosta-melhorar-retrospectiva-claude-code.md](fontes/orafaelscosta-melhorar-retrospectiva-claude-code.md).
 - **Protótipo Comentário→DM sem ManyChat** (reel do @maxcarrau.ia,
   Caso 008, 17/12/2026) — protótipo local provado na API oficial da
   Meta, nenhuma DM real. Guardar até ter volume, por decisão do

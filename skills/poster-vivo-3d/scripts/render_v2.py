@@ -66,7 +66,7 @@ CAPTIONS = [
     ["Chegou em casa pesado,", "com a cabeça cheia?", "e aquele peso no corpo."],
     ["O Kit Banho de Ervas", "junta os dois banhos:", "limpeza e abertura de caminhos."],
     ["Primeiro a arruda:", "limpa, descarrega", "e tira esse peso do corpo."],
-    ["Depois, alecrim e louro", "abrem caminhos:", "para abertura de caminhos, do jeito tradicional."],
+    ["Depois, alecrim e louro", "abrem caminhos:", "do jeito tradicional."],
     ["Ferveu, desligou,", "pôs as ervas,", "esperou amornar",
      "e jogou do pescoço para baixo.", "Limpeza primeiro,",
      "caminho aberto depois.", "Kit Banho de Ervas,", "do Toque de Axé.",

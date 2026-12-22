@@ -9,7 +9,13 @@ import os from 'node:os';
 import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
 
-const requireFromRemotion = createRequire(process.env.REMOTION_PROJETO || './package.json'); // pasta do projeto Remotion
+// REMOTION_PROJETO: pasta do projeto Remotion (onde está o package.json e o node_modules/ws)
+// ou o caminho do próprio package.json. Padrão: a pasta atual.
+let remotionPkg = path.resolve(process.env.REMOTION_PROJETO || '.');
+if (fs.existsSync(remotionPkg) && fs.statSync(remotionPkg).isDirectory()) {
+  remotionPkg = path.join(remotionPkg, 'package.json');
+}
+const requireFromRemotion = createRequire(remotionPkg);
 const WebSocket = requireFromRemotion('ws');
 
 const args = Object.fromEntries(process.argv.slice(2).reduce((acc, cur, i, arr) => {
@@ -26,7 +32,26 @@ const width = Number(args.width || 1080);
 const height = Number(args.height || 1920);
 const mode = args.mode || 'seek';
 const quality = Number(args.quality || 90);
-const chrome = args.chrome || process.env.CHROME_HEADLESS; // caminho do chrome-headless-shell da sua instalação Remotion (variável CHROME_HEADLESS)
+// caminho do chrome-headless-shell: --chrome, ou variável CHROME_HEADLESS, ou binário padrão no PATH
+function acharNoPath(nomes) {
+  for (const dir of (process.env.PATH || '').split(path.delimiter).filter(Boolean)) {
+    for (const nome of nomes) {
+      const cand = path.join(dir, nome);
+      try { fs.accessSync(cand, fs.constants.X_OK); if (fs.statSync(cand).isFile()) return cand; } catch {}
+    }
+  }
+  return undefined;
+}
+const chrome = args.chrome || process.env.CHROME_HEADLESS ||
+  acharNoPath(['chrome-headless-shell', 'chromium', 'chromium-browser', 'google-chrome', 'google-chrome-stable']);
+if (!chrome) {
+  console.error('ERRO: Chrome headless não informado. Passe --chrome <caminho do chrome-headless-shell> ou defina a variável CHROME_HEADLESS (ex.: CHROME_HEADLESS=/caminho/para/chrome-headless-shell). Também aceito chrome-headless-shell, chromium ou google-chrome se estiverem no PATH. A pasta do projeto Remotion (de onde vem o pacote ws) pode ser indicada em REMOTION_PROJETO.');
+  process.exit(1);
+}
+if (!fs.existsSync(chrome)) {
+  console.error(`ERRO: Chrome headless não encontrado em: ${chrome}. Confira o caminho passado em --chrome ou em CHROME_HEADLESS.`);
+  process.exit(1);
+}
 const frames = Math.max(1, Math.round(duration * fps));
 
 const mime = {

@@ -72,12 +72,25 @@ MP3 da voz clonada para a mixagem final.
 ## Outra marca (brand.json)
 
 A identidade da marca não fica no código: `template/brand.json`
-traz marca, slogan, CTA, @ e cores, e o `template/src/Reel.jsx` lê
-dele. Para outra marca (Obsidella, Toque de Axé), troque só o
-`brand.json` e o JSON de textos da variante — nada de editar JSX.
+traz marca, slogan, CTA, @, cores e os textos fixos das cenas
+(`tituloTarefas`, `fraseMarca`, `tituloCta` e `subtituloCta`), e o
+`template/src/Reel.jsx` lê todos esses campos dele (a `marca` entra
+como texto alternativo da foto de perfil). Para outra marca
+(Obsidella, Toque de Axé), troque o `brand.json` e o JSON de textos
+da variante — sem editar JSX. Os textos das variantes (profissão,
+gancho, tarefas) continuam nos `variants/*.json`.
+
+Correção de 22/12/2026: `cores.destaque` passou de `#22d3ee` para
+`#12e6e6`, e `cores.textoSuave` de `#bcd3ee` para `#c7d7ee`, que
+eram as cores fixas do JSX antes do `brand.json`. Assim o render da
+marca original mantém a aparência. O render com o `brand.json`
+ainda precisa ser conferido.
 
 ## Trilha
 
-A trilha é um arquivo de áudio da pasta do projeto
-(`audio/trilha.wav`): sintetize localmente a 120 BPM ou use um
-arquivo seu, no mesmo ritmo. Nada de caminho fixo de máquina.
+A trilha é um arquivo de áudio da pasta do projeto: sintetize
+localmente a 120 BPM ou use um arquivo seu, no mesmo ritmo. Nada de
+caminho fixo de máquina. O `scripts/mixar-audio.sh` procura, nesta
+ordem, `audio/trilha-<duração>s.wav` (ex.: `trilha-20s.wav`),
+`audio/trilha.wav` e `audio/trilha-original.wav`; se nenhuma
+existir, para com erro.

@@ -26,10 +26,19 @@ import rough from "roughjs";
 import brand from "../brand.json";
 const NAVY_DARK = brand.cores.fundoEscuro;
 const NAVY = brand.cores.fundo;
-const CYAN = "#12e6e6";
-const WHITE = "#ffffff";
-const SOFT = "#c7d7ee";
+const CYAN = brand.cores.destaque;
+const WHITE = brand.cores.texto;
+const SOFT = brand.cores.textoSuave;
+const MARCA = brand.marca;
 const FONT = "'Noto Sans', 'Liberation Sans', Arial, sans-serif";
+
+// "#rrggbb" + alfa -> "rgba(r,g,b,a)", para os tons translúcidos da cor de destaque
+function hexToRgba(hex, alpha) {
+  const h = hex.replace("#", "");
+  const full = h.length === 3 ? h.split("").map((c) => c + c).join("") : h;
+  const n = parseInt(full, 16);
+  return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${alpha})`;
+}
 
 // --- Rough.js: traços "desenhados à mão", gerados uma vez com seed fixa ---
 const gen = rough.generator();
@@ -86,7 +95,7 @@ function Background({ frame, totalFrames }) {
       <AbsoluteFill
         style={{
           backgroundImage:
-            "radial-gradient(rgba(18,230,230,0.13) 3px, transparent 3.5px)",
+            `radial-gradient(${hexToRgba(CYAN, 0.13)} 3px, transparent 3.5px)`,
           backgroundSize: "72px 72px",
         }}
       />
@@ -100,7 +109,7 @@ function Background({ frame, totalFrames }) {
           height: 840,
           borderRadius: "50%",
           background:
-            "radial-gradient(circle, rgba(18,230,230,0.20) 0%, rgba(18,230,230,0) 65%)",
+            `radial-gradient(circle, ${hexToRgba(CYAN, 0.2)} 0%, ${hexToRgba(CYAN, 0)} 65%)`,
         }}
       />
     </AbsoluteFill>
@@ -183,7 +192,7 @@ function SceneTasks({ frame, tarefas, start, end }) {
           color: WHITE,
         }}
       >
-        Delegue para a IA:
+        {brand.tituloTarefas}
       </div>
       <div style={{ marginTop: 64, display: "flex", flexDirection: "column", gap: 34 }}>
         {tarefas.map((tarefa, i) => {
@@ -203,7 +212,7 @@ function SceneTasks({ frame, tarefas, start, end }) {
                 alignItems: "center",
                 gap: 32,
                 backgroundColor: "rgba(255,255,255,0.07)",
-                border: "2px solid rgba(18,230,230,0.35)",
+                border: `2px solid ${hexToRgba(CYAN, 0.35)}`,
                 borderRadius: 36,
                 padding: "42px 44px",
               }}
@@ -261,6 +270,7 @@ function SceneSlogan({ frame, start, end }) {
     >
       <Img
         src={staticFile("perfil.jpg")}
+        alt={MARCA}
         style={{
           width: 500,
           height: 500,
@@ -281,7 +291,7 @@ function SceneSlogan({ frame, start, end }) {
           color: WHITE,
         }}
       >
-        Não compete com a IA.
+        {brand.fraseMarca}
       </div>
       <div style={{ position: "relative", marginTop: 26, width: 900, height: 190 }}>
         <svg
@@ -354,9 +364,9 @@ function SceneCta({ frame, start, end }) {
           color: WHITE,
         }}
       >
-        Comande a IA
+        {brand.tituloCta.linha1}
         <br />
-        em <span style={{ color: CYAN }}>7 Dias</span>
+        {brand.tituloCta.linha2Antes}<span style={{ color: CYAN }}>{brand.tituloCta.linha2Destaque}</span>
       </div>
       <div
         style={{
@@ -369,8 +379,8 @@ function SceneCta({ frame, start, end }) {
           color: SOFT,
         }}
       >
-        Aprenda a delegar, automatizar
-        <br />e criar agentes — na prática.
+        {brand.subtituloCta.linha1}
+        <br />{brand.subtituloCta.linha2}
       </div>
       <div
         style={{

@@ -42,6 +42,10 @@ confiança, que é o ativo mais caro do Levy.
       Comandante só para trilha gratuita; crianças fora de anúncio.
 - [ ] Soa como o Levy falando, ou como guru de reel?
 
+Nota: os 6 itens normativos do checklist estão no `SKILL.md` do
+Loop Honesto, que é a fonte única; o item "Guardrails" aqui é uma
+checagem complementar deste caso.
+
 ---
 
 ## Roteiro 1 — Comandante de IA (contador)

@@ -1,9 +1,10 @@
 # Biblioteca de Skills do Levy
 
 Repositório público com as skills (métodos reutilizáveis para IA) que o
-Levy aprovou. Cada skill nasceu de um post real (X, Instagram etc.),
-foi analisada, testada de verdade e só entrou aqui depois do teste
-funcionar e o Levy aprovar.
+Levy aprovou. Cada skill nasceu de um post real (X, Instagram etc.)
+e foi analisada antes de entrar. Aprovada não quer dizer testada por
+completo: veja a situação real de cada uma em
+"Selos: aprovada × testada", mais abaixo.
 
 **Nunca usou? Comece pelo [COMECE-AQUI.md](COMECE-AQUI.md)** — guia
 simples, sem precisar saber programar nem ter conta no GitHub.
@@ -96,6 +97,9 @@ registrados para revisitar sem retestar do zero:
   **envios por alcance** e **seguidores por alcance**. Sem mediana,
   sem conclusão. Registro em
   [fontes/devaprender-instagram-agent-skill.md](fontes/devaprender-instagram-agent-skill.md).
+- **Didática do curso Comandante de IA** — mora no repositório
+  privado `comandante-ia`, em `formatos/trilha-gratuita-7-dias/`.
+  A Biblioteca só aponta para lá, sem duplicar o conteúdo.
 - **Recorte Estúdio de Vídeo Curto** (post no X de Yuanye, Caso 007,
   17/12/2026) — Cinematic Video Master, Motion Design LottieFiles e
   librosa testados; ganho de direção provado, mas os princípios já

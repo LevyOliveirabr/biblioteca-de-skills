@@ -1,6 +1,7 @@
-# Fontes: ajuste <FONTES_DO_SISTEMA> para a pasta de fontes da sua máquina
-# (ex.: /usr/share/fonts/truetype/noto/ no Linux).
 #!/usr/bin/env python3
+# Fontes: defina a variável de ambiente FONTES_DIR com a pasta de fontes
+# da sua máquina (ex.: /usr/share/fonts/truetype/noto/ no Linux).
+# Sem FONTES_DIR, o script procura nas pastas padrão do sistema.
 """Pôster 3D animado (réplica local do método banana3-3d-poster).
 
 Camadas: fundo (plate escuro) -> tipografia atrás -> produto RGBA ->
@@ -8,6 +9,7 @@ tipografia na frente -> partículas. Parallax/dolly suave, 1080x1920, 60fps.
 Código próprio; nenhum script do repositório é executado.
 """
 import math
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -23,10 +25,45 @@ OUT.mkdir(exist_ok=True)
 W, H, FPS, DUR = 1080, 1920, 60, 7.0
 NFRAMES = int(FPS * DUR)
 
-SERIF_BLACK = "<FONTES_DO_SISTEMA>/NotoSerif-Black.ttf"
-SERIF_BOLD_IT = "<FONTES_DO_SISTEMA>/NotoSerif-BoldItalic.ttf"
-SANS_BOLD = "<FONTES_DO_SISTEMA>/NotoSans-Bold.ttf"
-SANS = "<FONTES_DO_SISTEMA>/NotoSans-Regular.ttf"
+FONTES_PADRAO = [
+    "/usr/share/fonts/truetype/noto",  # Linux (Debian/Ubuntu)
+    "/usr/share/fonts/noto",  # Linux (Fedora/Arch)
+    "/usr/local/share/fonts/noto",
+    "/Library/Fonts",  # macOS
+    os.path.expanduser("~/Library/Fonts"),
+    os.path.join(os.environ.get("WINDIR", "C:\\Windows"), "Fonts"),  # Windows
+]
+FONTES_NECESSARIAS = ("NotoSerif-Black.ttf", "NotoSerif-BoldItalic.ttf",
+                      "NotoSans-Bold.ttf", "NotoSans-Regular.ttf")
+
+
+def localizar_fontes():
+    """Pasta das fontes Noto: FONTES_DIR, ou a primeira pasta padrão que tenha todas."""
+    env = os.environ.get("FONTES_DIR")
+    if env:
+        pasta = Path(env).expanduser()
+        faltando = [f for f in FONTES_NECESSARIAS if not (pasta / f).is_file()]
+        if faltando:
+            sys.exit(f"ERRO: FONTES_DIR={env} não contém: {', '.join(faltando)}. "
+                     "Aponte FONTES_DIR para a pasta onde estão as fontes Noto "
+                     "(Noto Serif e Noto Sans).")
+        return pasta
+    for cand in FONTES_PADRAO:
+        pasta = Path(cand)
+        if all((pasta / f).is_file() for f in FONTES_NECESSARIAS):
+            return pasta
+    sys.exit("ERRO: fontes Noto não encontradas. Defina FONTES_DIR com a pasta "
+             "que contém NotoSerif-Black.ttf, NotoSerif-BoldItalic.ttf, "
+             "NotoSans-Bold.ttf e NotoSans-Regular.ttf (ex.: "
+             "FONTES_DIR=/usr/share/fonts/truetype/noto), ou instale as fontes "
+             "Noto. Pastas verificadas: " + ", ".join(FONTES_PADRAO))
+
+
+FONTES = localizar_fontes()
+SERIF_BLACK = str(FONTES / "NotoSerif-Black.ttf")
+SERIF_BOLD_IT = str(FONTES / "NotoSerif-BoldItalic.ttf")
+SANS_BOLD = str(FONTES / "NotoSans-Bold.ttf")
+SANS = str(FONTES / "NotoSans-Regular.ttf")
 
 CREAM = (243, 234, 214)
 GOLD = (216, 178, 106)

@@ -14,7 +14,8 @@ TGA e o que vier. Intensidade máxima na forma, verdade no fato.
 **Exagero de forma, nunca de fato.**
 
 - Pode: frase curta e cortante, contraste forte, tensão, imagem
-  concreta, número real, pergunta que dói, inimigo comum, custo de
+  concreta, número real, pergunta que dói, inimigo comum (proibido para o Toque de Axé — ver
+  "Restrições por projeto" abaixo), custo de
   adiar dito com força, hipérbole óbvia de estilo ("isso aqui muda
   o jogo" é opinião; "100 mil pessoas garantidas" é fato falso).
 - Não pode: resultado, prazo, preço, vaga, desconto, depoimento ou

@@ -85,6 +85,14 @@ ffmpeg -i saida-mudo.mp4 -i audio.wav -c:v copy -c:a aac \
   -b:a 160k -shortest -movflags +faststart saida.mp4
 ```
 
+- Variáveis da captura: `REMOTION_PROJETO` = pasta do projeto
+  Remotion que tem o `package.json` e o `node_modules/ws` (ou o
+  caminho do próprio `package.json`); sem ela, vale a pasta atual.
+  `CHROME_HEADLESS` = caminho do `chrome-headless-shell` (ou passe
+  `--chrome <caminho>`); sem os dois, o script procura
+  chrome-headless-shell, chromium ou google-chrome no PATH e, se não
+  achar, para com erro claro.
+
 - QA obrigatório: contact sheet com o meio de cada cena; conferir
   texto cortado, sobreposição, nomes e números; ffprobe de
   resolução/fps/duração/áudio; volume médio perto de -20 dB.

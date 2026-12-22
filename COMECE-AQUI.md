@@ -29,7 +29,7 @@ do Levy. É como olhar uma prateleira sem tirar os livros do lugar.
 
 ## 3. Escolha uma skill
 
-Hoje são 9 skills aprovadas:
+Hoje são 10 skills aprovadas:
 
 1. **Vídeo com IA — Padrão** (`skills/video-com-ia-padrao`) — você
    manda um vídeo seu e a IA transforma o cenário mantendo seu rosto,
@@ -54,6 +54,9 @@ Hoje são 9 skills aprovadas:
 9. **Ganchos que Param o Dedo** (`skills/ganchos-que-param-o-dedo`)
    — criar e testar gancho forte de anúncio e reel, com critério
    fechado antes de gastar.
+10. **Padrão Universal de Vídeo com IA** (`skills/padrao-universal-video-ia`)
+    — planejar qualquer vídeo com IA antes de gerar: 25 perguntas,
+    cena mais difícil primeiro e aprovações por etapa.
 
 Não tente usar todas de uma vez. Escolha a que resolve o que você
 quer fazer agora.
@@ -165,6 +168,8 @@ Links diretos dos manuais:
   https://github.com/LevyOliveirabr/biblioteca-de-skills/blob/main/skills/comunicacao-estrategica-cnv-poder/MANUAL.md
 - Ganchos que Param o Dedo:
   https://github.com/LevyOliveirabr/biblioteca-de-skills/blob/main/skills/ganchos-que-param-o-dedo/MANUAL.md
+- Padrão Universal de Vídeo com IA:
+  https://github.com/LevyOliveirabr/biblioteca-de-skills/blob/main/skills/padrao-universal-video-ia/MANUAL.md
 
 ## 9. Regras simples
 

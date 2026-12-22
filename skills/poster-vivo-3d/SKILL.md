@@ -16,7 +16,16 @@ description: Transforma foto de produto em pôster animado 3D vertical com tipog
 
 ## Preparar as camadas
 
-- Recorte o produto em camada RGBA transparente (rembg ou equivalente).
+- Recorte o produto em camada RGBA transparente com conferência
+  visual obrigatória: o recorte automático é tentativa, nunca
+  verdade. No produto com ervas, os modelos seguros do rembg
+  falharam (U²-Net apagou a arruda, ISNet deixou fantasmas,
+  BiRefNet estourou a memória) — confira o alfa quadro a quadro e
+  corrija na mão, ou use a foto sobre o fundo derivado sem recorte.
+- Os arquivos do produto não vêm prontos: gere ou fotografe o
+  produto sem texto e salve `assets/foto-produto.png` (foto limpa)
+  e `assets/produto-rgba.png` (recorte conferido) na pasta do
+  projeto, antes de montar.
 - **Confira o recorte visualmente, sempre.** O recorte automático já
   errou feio no teste: descartou um maço de arruda e mordeu a
   embalagem. Corrija o canal alfa manualmente quando ele comer parte
@@ -39,9 +48,18 @@ description: Transforma foto de produto em pôster animado 3D vertical com tipog
 
 - Estrutura curta e direta: gancho na dor → apresentação do produto →
   função de cada elemento → preparo/uso → frase de efeito → CTA.
-- Tom claro e direto, afirmando a função de cada elemento. Nada de
-  "não promete", nada de explicação de que não existe milagre, nada de
-  texto dizendo que foi simplificado.
+- Tom claro e direto, afirmando a função de cada elemento.
+
+**A regra "nada de 'não promete'", sem ambiguidade:**
+- **Proíbe** texto defensivo dentro da peça: "não é milagre", "não
+  promete cura", "versão simplificada" — isso enfraquece a peça e
+  soa como desculpa.
+- **Permite** afirmar a função tradicional de cada elemento
+  ("arruda: limpeza e descarrego").
+- **Proíbe** diagnosticar a pessoa ("isso é energia parada") ou
+  prometer resultado na vida dela ("vai abrir seus caminhos",
+  "prosperidade", "cura"). Função da erva pode; efeito garantido
+  na pessoa, nunca.
 - Escreva o roteiro exato em arquivo próprio, para o usuário gravar ou
   clonar a voz depois sem reescrever nada.
 

@@ -139,6 +139,16 @@ Regra de bolso: se a pergunta serve para todo vídeo, é núcleo. Se só muda qu
 
 *Tipos mistos: um tipo principal + no máximo um módulo secundário.*
 
+### As 3 travadas de cada módulo (PROPOSTA — aguardando aprovação do Levy)
+
+- **Receita:** (1) estado da comida em cada etapa; (2) receita executável de verdade, com quantidades/tempos batendo com a legenda; (3) som-chave de cada cena.
+- **Comercial de produto com modelo (Obsidella):** (1) foto oficial do produto e fidelidade dele em cena (a peça é a estrela; a modelo é coadjuvante); (2) o que pode ser afirmado sobre o produto — nada além do real; (3) cena viva de desejo (ela usando de verdade), nunca foto de fornecedor nem linguagem erótica — linguagem de moda/desfile.
+- **Historinha animada:** (1) desenho e regras de cada personagem; (2) faixa etária e o que nunca pode aparecer; (3) a lição, se houver — ou "não tem", declarado.
+- **Filme / cena com diálogo:** (1) o que cada personagem quer na cena e o que muda nela; (2) posição e direção do olhar para os cortes combinarem; (3) como cada fala é dita.
+- **Novelinha / serial:** (1) o que a bíblia da série manda respeitar; (2) como termina para querer o próximo; (3) quem chegou agora entende sem ter visto os anteriores?
+- **Talking head:** (1) autorização por escrito da voz/imagem; (2) critério de reprovação de boca/rosto (sincronia, dentes, olhar); (3) a pessoa aprovou cada frase?
+- **Motion design:** (1) ordem de leitura de cada tela (primeiro/segundo/terceiro); (2) tempo de leitura de cada texto; (3) números e logo conferidos na fonte.
+
 ## 8. Regras anti-burocracia (para o padrão não virar um formulário chato)
 
 1. **Tetos:** núcleo ≤ 25 perguntas, módulo ≤ 8, pacote ≤ 6, card total ≤ 40.
@@ -146,7 +156,7 @@ Regra de bolso: se a pergunta serve para todo vídeo, é núcleo. Se só muda qu
 3. **O operador só vê o que se aplica** ao tipo do vídeo.
 4. **Sem resposta em branco:** resposta, "padrão da casa", "herdado da referência" ou "não tem".
 5. **Card nunca começa vazio:** parte do último aprovado do mesmo tipo.
-6. **Três perguntas travadas por tipo:** as que nunca se responde no automático.
+6. **Três perguntas travadas por tipo:** as que nunca se responde no automático. As travadas de cada módulo estão declaradas na seção 7, junto de cada módulo — marcadas como PROPOSTA até o Levy aprovar.
 7. **Uma pergunta, uma decisão.**
 
 ## 9. Como o padrão melhora com o tempo (sem virar bagunça)
@@ -165,4 +175,4 @@ Repare: são as mesmas 25 perguntas da receita. Mudaram as respostas, o peso (aq
 
 ---
 
-*Documentos desta pasta: `CARD-UNIVERSAL.md` (modelo em branco para copiar), `COMPARATIVO-PILOTO.md` (polpetone × parmegiana), `ANEXO-REVISAO-CLAUDE-PADRAO-UNIVERSAL.md` (a análise completa do Claude) e `ANEXO-CARD-RECEITA-37-ITENS.md` (o card de receita detalhado, de onde o núcleo nasceu).*
+*Documentos desta skill: `templates/card-universal.md` (modelo em branco para copiar), `exemplos/comparativo-piloto-parmegiana.md` (polpetone × parmegiana), `anexos/revisao-claude-padrao-universal.md` (a análise completa do Claude) e `anexos/card-receita-37-itens.md` (o card de receita detalhado, de onde o núcleo nasceu).*

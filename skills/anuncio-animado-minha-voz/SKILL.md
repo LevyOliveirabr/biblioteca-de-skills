@@ -68,3 +68,16 @@ Template renderizou variantes contador e assistente de licitação em
 ~47s por vídeo de 12s e ~84s no de 20s, custo zero além de computação
 local. Aprovado pelo Levy em 13/12/2026 ("Gostei muito"). Pendente:
 MP3 da voz clonada para a mixagem final.
+
+## Outra marca (brand.json)
+
+A identidade da marca não fica no código: `template/brand.json`
+traz marca, slogan, CTA, @ e cores, e o `template/src/Reel.jsx` lê
+dele. Para outra marca (Obsidella, Toque de Axé), troque só o
+`brand.json` e o JSON de textos da variante — nada de editar JSX.
+
+## Trilha
+
+A trilha é um arquivo de áudio da pasta do projeto
+(`audio/trilha.wav`): sintetize localmente a 120 BPM ou use um
+arquivo seu, no mesmo ritmo. Nada de caminho fixo de máquina.

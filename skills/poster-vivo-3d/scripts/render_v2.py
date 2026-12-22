@@ -1,3 +1,5 @@
+# ROTEIRO HISTÓRICO DE TESTE — NÃO É COPY APROVADA.
+# CTA "Chama no direct" = CTA de teste, sem fluxo de venda ativo.
 #!/usr/bin/env python3
 """Pôster 3D longo v2 — Kit Banho de Ervas (5 cenas, ~34,6s, 1080x1920, 60fps).
 
@@ -61,7 +63,7 @@ def paste_layer(canvas, layer, cx, cy, scale=1.0, alpha=1.0):
     canvas.alpha_composite(img, (round(cx - nw / 2), round(cy - nh / 2)))
 
 CAPTIONS = [
-    ["Chegou em casa pesado,", "com a cabeça cheia?", "Isso é energia parada."],
+    ["Chegou em casa pesado,", "com a cabeça cheia?", "e aquele peso no corpo."],
     ["O Kit Banho de Ervas", "junta os dois banhos:", "limpeza e abertura de caminhos."],
     ["Primeiro a arruda:", "limpa, descarrega", "e tira esse peso do corpo."],
     ["Depois, alecrim e louro", "abrem caminhos:", "ânimo, clareza e prosperidade."],

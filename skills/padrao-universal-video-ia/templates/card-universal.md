@@ -44,10 +44,10 @@ Copie este arquivo para a pasta do vídeo, renomeie para `roteiro.md` e preencha
 25. Teto de tentativas e de gasto por pedaço:
 
 ## Módulo do tipo (cole aqui as perguntas do módulo e responda)
-- (ver MANUAL-DE-USO.md, seção 7)
+- (ver MANUAL.md, seção 7)
 
 ## Pacote de destino (cole o do formato e responda)
-- (ver MANUAL-DE-USO.md, seção 6)
+- (ver MANUAL.md, seção 6)
 
 ## Registro de produção (preencher durante)
 - Cena-herói e resultado do teste:

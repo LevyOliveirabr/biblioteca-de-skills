@@ -1,3 +1,5 @@
+# Fontes: ajuste <FONTES_DO_SISTEMA> para a pasta de fontes da sua máquina
+# (ex.: /usr/share/fonts/truetype/noto/ no Linux).
 #!/usr/bin/env python3
 """Pôster 3D animado (réplica local do método banana3-3d-poster).
 
@@ -21,10 +23,10 @@ OUT.mkdir(exist_ok=True)
 W, H, FPS, DUR = 1080, 1920, 60, 7.0
 NFRAMES = int(FPS * DUR)
 
-SERIF_BLACK = "/usr/share/fonts/truetype/noto/NotoSerif-Black.ttf"
-SERIF_BOLD_IT = "/usr/share/fonts/truetype/noto/NotoSerif-BoldItalic.ttf"
-SANS_BOLD = "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
-SANS = "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf"
+SERIF_BLACK = "<FONTES_DO_SISTEMA>/NotoSerif-Black.ttf"
+SERIF_BOLD_IT = "<FONTES_DO_SISTEMA>/NotoSerif-BoldItalic.ttf"
+SANS_BOLD = "<FONTES_DO_SISTEMA>/NotoSans-Bold.ttf"
+SANS = "<FONTES_DO_SISTEMA>/NotoSans-Regular.ttf"
 
 CREAM = (243, 234, 214)
 GOLD = (216, 178, 106)

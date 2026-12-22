@@ -19,7 +19,9 @@ OUT="${3:?informe o arquivo de saída}"
 DUR="${4:-20}"
 DIR="$(cd "$(dirname "$0")/.." && pwd)"
 MUSIC="$DIR/audio/trilha-${DUR}s.wav"
+[ -f "$MUSIC" ] || MUSIC="$DIR/audio/trilha.wav"
 [ -f "$MUSIC" ] || MUSIC="$DIR/audio/trilha-original.wav"
+[ -f "$MUSIC" ] || { echo "ERRO: nenhuma trilha encontrada em $DIR/audio/ (procurei trilha-${DUR}s.wav, trilha.wav e trilha-original.wav)" >&2; exit 1; }
 
 VOICE_DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$VOICE")
 DELAY_MS=$(python3 -c "

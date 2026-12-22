@@ -7,8 +7,19 @@
   "cores": {
     "fundo": "#0a2144",
     "fundoEscuro": "#06162c",
-    "destaque": "#22d3ee",
+    "destaque": "#12e6e6",
     "texto": "#ffffff",
-    "textoSuave": "#bcd3ee"
+    "textoSuave": "#c7d7ee"
+  },
+  "tituloTarefas": "Delegue para a IA:",
+  "fraseMarca": "Não compete com a IA.",
+  "tituloCta": {
+    "linha1": "Comande a IA",
+    "linha2Antes": "em ",
+    "linha2Destaque": "7 Dias"
+  },
+  "subtituloCta": {
+    "linha1": "Aprenda a delegar, automatizar",
+    "linha2": "e criar agentes — na prática."
   }
 }

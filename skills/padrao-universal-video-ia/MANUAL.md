@@ -156,7 +156,7 @@ Regra de bolso: se a pergunta serve para todo vídeo, é núcleo. Se só muda qu
 3. **O operador só vê o que se aplica** ao tipo do vídeo.
 4. **Sem resposta em branco:** resposta, "padrão da casa", "herdado da referência" ou "não tem".
 5. **Card nunca começa vazio:** parte do último aprovado do mesmo tipo.
-6. **Três perguntas travadas por tipo:** as que nunca se responde no automático. As travadas de cada módulo estão declaradas na seção 7, junto de cada módulo — marcadas como PROPOSTA até o Levy aprovar.
+6. **Três perguntas travadas por tipo:** as que nunca se responde no automático. As travadas de cada módulo estão reunidas ao fim da seção 7 — marcadas como PROPOSTA até o Levy aprovar.
 7. **Uma pergunta, uma decisão.**
 
 ## 9. Como o padrão melhora com o tempo (sem virar bagunça)

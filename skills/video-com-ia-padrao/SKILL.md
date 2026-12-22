@@ -39,7 +39,7 @@ description: Edita e transforma qualquer vídeo com IA: transcreve, limpa a fala
 
 ## Pré-edição local aprovada: auto-editor e MediaPipe
 
-Teste real aprovado por Levy em 15/12/2026. Use estas duas ferramentas como melhoria desta skill, não como skill separada. Demucs e rembg não entra como recorte confiável: no produto com ervas, os modelos seguros apagaram parte do produto e deixaram fantasmas; recorte é tentativa com conferência visual do alfa e correção manual (mesmo procedimento do poster-vivo-3d).
+Teste real aprovado por Levy em 15/12/2026. Use estas duas ferramentas como melhoria desta skill, não como skill separada. Demucs e rembg não entram como recorte confiável: no produto com ervas, os modelos seguros apagaram parte do produto e deixaram fantasmas; recorte é tentativa com conferência visual do alfa e correção manual (mesmo procedimento do poster-vivo-3d).
 
 ### auto-editor — primeiro corte de pausas
 
@@ -122,3 +122,15 @@ e salve na pasta do projeto, junto do script. A saída é vídeo sem áudio; mux
 
 - Entregue o vídeo final junto com as cenas individuais, dizendo o que foi cortado da fala, o que foi transformado, quanto custou e o que ficou pendente de decisão do usuário. Não publique nada sem aprovação.
 
+
+## Websites
+
+- [Google Flow](https://labs.google/flow) for video-to-video editing of the uploaded scenes. Carry the scene files, the exact English prompt per scene, one generation per scene and a credit ceiling into the browser task, and verify credits spent, duration and preservation of face, gestures and audio in the report.
+
+## Alternatives for better results
+
+- Grave um vídeo novo curto, de 10 a 20 segundos por cena, câmera parada ou acompanhando devagar, boa luz no rosto e gestos naturais, quando o vídeo enviado estiver tremido, escuro ou com gente demais no fundo.
+
+- Segure um objeto na gravação quando quiser que ele também se transforme na cena gerada.
+
+- Divida um vídeo longo em uma série de reels curtos, um gancho por vídeo, quando a fala tem vários assuntos e o objetivo é anúncio ou rede social.

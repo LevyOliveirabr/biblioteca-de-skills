@@ -17,8 +17,14 @@ narração e legendas. Siga este método:
    de apoio na frente. Confira a leitura em frame parado.
 4. **Roteiro curto e direto**: gancho na dor → apresentação → função
    de cada elemento → preparo/uso → frase de efeito → CTA. Afirme a
-   função de cada elemento, sem "não promete" e sem explicação de
-   milagre. Entregue o roteiro escrito para gravação de voz.
+   função de cada elemento. Regra "nada de 'não promete'", sem
+   ambiguidade: proibido texto defensivo dentro da peça ("não é
+   milagre", "não promete cura", "versão simplificada"); permitido
+   afirmar a função tradicional de cada elemento ("arruda: limpeza e
+   descarrego"); proibido diagnosticar a pessoa ("isso é energia
+   parada") ou prometer resultado na vida dela ("vai abrir seus
+   caminhos", "prosperidade", "cura"). Entregue o roteiro escrito
+   para gravação de voz.
 5. **Renderize** com parallax/dolly entre fundo, título e produto,
    produto flutuando e partículas discretas. Narração placeholder em
    português, trilha baixa, legendas queimadas sincronizadas.

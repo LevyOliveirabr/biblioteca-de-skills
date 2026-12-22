@@ -23,8 +23,9 @@ import rough from "roughjs";
 // margens laterais de 90px (topo e rodapé livres para a UI do app).
 // ---------------------------------------------------------------------------
 
-const NAVY_DARK = "#06162c";
-const NAVY = "#0a2144";
+import brand from "../brand.json";
+const NAVY_DARK = brand.cores.fundoEscuro;
+const NAVY = brand.cores.fundo;
 const CYAN = "#12e6e6";
 const WHITE = "#ffffff";
 const SOFT = "#c7d7ee";
@@ -48,7 +49,7 @@ const UNDERLINE_PATHS = roughPaths(
   })
 );
 
-// Elipse ao redor de "Comanda ela." (cena 3)
+// Elipse ao redor de "{brand.slogan}" (cena 3)
 const ELLIPSE_PATHS = roughPaths(
   gen.ellipse(450, 95, 860, 170, {
     stroke: CYAN,
@@ -316,7 +317,7 @@ function SceneSlogan({ frame, start, end }) {
             color: CYAN,
           }}
         >
-          Comanda ela.
+          {brand.slogan}
         </div>
       </div>
     </AbsoluteFill>
@@ -341,7 +342,7 @@ function SceneCta({ frame, start, end }) {
         ...sceneStyle(frame, start, end + 30), // sem fade-out: termina no CTA
       }}
     >
-      <Kicker>Trilha gratuita</Kicker>
+      <Kicker>{brand.ctaRotulo}</Kicker>
       <div
         style={{
           marginTop: 48,
@@ -385,7 +386,7 @@ function SceneCta({ frame, start, end }) {
           borderRadius: 999,
         }}
       >
-        Link na bio
+        {brand.ctaTexto}
       </div>
       <div
         style={{
@@ -396,7 +397,7 @@ function SceneCta({ frame, start, end }) {
           color: CYAN,
         }}
       >
-        @comandante.de.ia
+        {brand.handle}
       </div>
     </AbsoluteFill>
   );

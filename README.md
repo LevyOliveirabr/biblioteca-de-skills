@@ -29,6 +29,20 @@ simples, sem precisar saber programar nem ter conta no GitHub.
 - `MANUAL-GERAL.md` — como criar uma skill nova a partir de um post, como
   instalar uma skill em outra IA e o padrão de qualidade.
 
+## Selos: aprovada × testada (são duas coisas diferentes)
+
+- **Aprovada** = o Levy decidiu que a skill entra na Biblioteca.
+- **Testada** = o método rodou de verdade, com resultado medido.
+
+Estado atual das 10 aprovadas: **7 testadas completas** (Vídeo com
+IA Padrão, Pôster Vivo 3D, Anúncio Animado, Vox Explainer, Loop
+Honesto, Modern Web Guidance, Protocolo de Poda), **1 testada
+parcial** (Padrão Universal — núcleo e módulo receita testados;
+demais módulos em desenho inicial) e **2 ainda não testadas**
+(Comunicação Estratégica — falta um uso real em conversa difícil;
+Ganchos que Param o Dedo — falta um teste de ponta a ponta com
+critério prévio e resultado medido).
+
 ## Índice de skills
 
 | Skill | O que faz | Nasceu de | Status |
@@ -68,9 +82,20 @@ registrados para revisitar sem retestar do zero:
 - **Protótipo Comentário→DM sem ManyChat** (reel do @maxcarrau.ia,
   Caso 008, 17/12/2026) — protótipo local provado na API oficial da
   Meta, nenhuma DM real. Guardar até ter volume, por decisão do
-  Levy; revisitar com dezenas de comentários com palavra-chave por
-  semana ou ManyChat virando custo real. Registro em
+  Levy. **Critério exato de reativação:** dezenas de comentários
+  com palavra-chave por semana OU o ManyChat virando custo real.
+  Limites técnicos já testados: 1 resposta privada por comentário
+  em até 7 dias; continuação só se a pessoa responder (janela de
+  24h); teto de 750 respostas/hora. Registro em
   [fontes/maxcarrau-comentario-dm.md](fontes/maxcarrau-comentario-dm.md).
+- **Tabela de métricas pós-publicação** (da descartada Instagram
+  Agent Skill, Caso 005, 15/12/2026) — a skill foi descartada, mas
+  a tabela de leitura de resultado fica como referência, sem
+  ressuscitar a skill: **múltiplo sobre a mediana da própria conta**
+  (resultado do post ÷ mediana do formato), **retenção de 3s**,
+  **envios por alcance** e **seguidores por alcance**. Sem mediana,
+  sem conclusão. Registro em
+  [fontes/devaprender-instagram-agent-skill.md](fontes/devaprender-instagram-agent-skill.md).
 - **Recorte Estúdio de Vídeo Curto** (post no X de Yuanye, Caso 007,
   17/12/2026) — Cinematic Video Master, Motion Design LottieFiles e
   librosa testados; ganho de direção provado, mas os princípios já

@@ -39,7 +39,7 @@ description: Edita e transforma qualquer vídeo com IA: transcreve, limpa a fala
 
 ## Pré-edição local aprovada: auto-editor e MediaPipe
 
-Teste real aprovado por Levy em 15/12/2026. Use estas duas ferramentas como melhoria desta skill, não como skill separada. Demucs e rembg não entraram: Demucs tem pesos pré-treinados apenas para fins científicos segundo o mantenedor e foi lento com ganho modesto; rembg com modelos comercialmente seguros falhou no produto com ervas testado.
+Teste real aprovado por Levy em 15/12/2026. Use estas duas ferramentas como melhoria desta skill, não como skill separada. Demucs e rembg não entra como recorte confiável: no produto com ervas, os modelos seguros apagaram parte do produto e deixaram fantasmas; recorte é tentativa com conferência visual do alfa e correção manual (mesmo procedimento do poster-vivo-3d).
 
 ### auto-editor — primeiro corte de pausas
 
@@ -56,7 +56,10 @@ Teste real aprovado por Levy em 15/12/2026. Use estas duas ferramentas como melh
 - Amostre cerca de 10 frames por segundo para análise; interpolar e suavizar o centro do rosto antes de recortar, para não tremer. No teste aprovado: 714/749 amostras detectadas, 95,3%, 478 pontos por detecção.
 - Recorte padrão do teste: largura de 82% do original, zoom aproximado de 1,22×, saída 720×1280, rosto um pouco acima do centro e legenda na faixa inferior sobre o tronco, aproximadamente 74–88% da altura, sempre conferindo frames reais.
 - Se a taxa de detecção for baixa, houver falhas longas ou o rosto sair do quadro, não force o reenquadramento: mantenha o enquadramento original ou ajuste manualmente e diga o limite.
-- Use `scripts/mediapipe_reenquadrar.py` com o modelo `face_landmarker.task`. A saída é vídeo sem áudio; muxar com o áudio original do mesmo trecho e conferir sincronia.
+- Use `scripts/mediapipe_reenquadrar.py` com o modelo
+`face_landmarker.task` — modelo público do MediaPipe: baixe de
+https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task
+e salve na pasta do projeto, junto do script. A saída é vídeo sem áudio; muxar com o áudio original do mesmo trecho e conferir sincronia.
 - Instalação de referência do teste: MediaPipe 1.4.0, OpenCV contrib/headless, modelo de 3,8 MB, código e modelo Apache-2.0. Nesta VM faltaram bibliotecas EGL/GLES e foi preciso extraí-las localmente e usar `LD_LIBRARY_PATH`; registre esse atrito se repetir, sem instalar no sistema sem necessidade.
 - Processe rosto localmente. Não envie frames para provedor externo só para rastrear.
 
@@ -119,22 +122,3 @@ Teste real aprovado por Levy em 15/12/2026. Use estas duas ferramentas como melh
 
 - Entregue o vídeo final junto com as cenas individuais, dizendo o que foi cortado da fala, o que foi transformado, quanto custou e o que ficou pendente de decisão do usuário. Não publique nada sem aprovação.
 
-## Available connectors
-
-- [Runway](/opt/hatch/connectors/runway_mcp/CONNECTOR.md) for the paid Aleph video-editing alternative when Google Flow cannot do the job.
-
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
-
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
-
-## Websites
-
-- [Google Flow](https://labs.google/flow) for video-to-video editing of the uploaded scenes. Carry the scene files, the exact English prompt per scene, one generation per scene and a credit ceiling into the browser task, and verify credits spent, duration and preservation of face, gestures and audio in the report.
-
-## Alternatives for better results
-
-- Grave um vídeo novo curto, de 10 a 20 segundos por cena, câmera parada ou acompanhando devagar, boa luz no rosto e gestos naturais, quando o vídeo enviado estiver tremido, escuro ou com gente demais no fundo.
-
-- Segure um objeto na gravação quando quiser que ele também se transforme na cena gerada.
-
-- Divida um vídeo longo em uma série de reels curtos, um gancho por vídeo, quando a fala tem vários assuntos e o objetivo é anúncio ou rede social.

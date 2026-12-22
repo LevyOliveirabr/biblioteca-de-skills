@@ -1,0 +1,14 @@
+{
+  "marca": "Comandante de IA",
+  "slogan": "Comanda ela.",
+  "ctaTexto": "Link na bio",
+  "ctaRotulo": "Trilha gratuita",
+  "handle": "@comandante.de.ia",
+  "cores": {
+    "fundo": "#0a2144",
+    "fundoEscuro": "#06162c",
+    "destaque": "#22d3ee",
+    "texto": "#ffffff",
+    "textoSuave": "#bcd3ee"
+  }
+}

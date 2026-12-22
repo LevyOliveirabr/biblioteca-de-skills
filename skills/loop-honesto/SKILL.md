@@ -39,6 +39,24 @@ Curiosidade segura atenção quando o fechamento entrega.
 - [ ] O novo gancho aponta para algo que existe hoje?
 - [ ] Soa como o Levy falando, ou como guru de reel?
 
+## Linha de conversão (fechamento do método)
+
+Retenção sem conversão é atenção perdida. Todo roteiro fecha com a
+linha de conversão do projeto, medida junto com a retenção:
+
+- **Comandante de IA:** CPL da captura e % que chega ao Dia 3 e ao
+  Dia 7 da trilha.
+- **Toque de Axé:** salvamentos + cliques na bio/direct por peça.
+- **Produto (ex.: Obsidella):** cliques no link e directs
+  iniciados por peça.
+
+Um roteiro só é "aprovado" se segurar a atenção **e** mover a sua
+linha de conversão contra a mediana do formato.
+
+Este SKILL.md é a única fonte normativa do checklist e dos
+guardrails; os arquivos em `exemplos/` são provas de uso e, em caso
+de divergência, vale este arquivo.
+
 ## Guardrails do Levy
 
 - Toque de Axé: nunca prometer resultado espiritual ou cura; falar

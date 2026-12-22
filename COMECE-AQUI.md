@@ -29,7 +29,11 @@ do Levy. É como olhar uma prateleira sem tirar os livros do lugar.
 
 ## 3. Escolha uma skill
 
-Hoje são 10 skills aprovadas:
+Hoje são 10 skills aprovadas. Atenção: aprovada não é o mesmo que
+testada — 7 foram testadas por completo, 1 foi testada em parte
+(Padrão Universal) e 2 ainda não foram testadas (Comunicação
+Estratégica e Ganchos que Param o Dedo). O detalhe está no
+README.md.
 
 1. **Vídeo com IA — Padrão** (`skills/video-com-ia-padrao`) — você
    manda um vídeo seu e a IA transforma o cenário mantendo seu rosto,

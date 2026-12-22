@@ -32,7 +32,18 @@ Prova: kit de banho de ervas do Toque de Axé, 30 s, 10 cenas,
 - Legenda inferior em card escuro, uma frase por cena, legível no
   celular. Progresso discreto (pontos) ajuda a segurar até o fim.
 - Tom do Levy: claro e direto, afirmando a função de cada coisa.
-  Sem "não promete", sem depoimento falso, sem garantia inventada.
+  Sem depoimento falso, sem garantia inventada.
+
+**A regra "nada de 'não promete'", sem ambiguidade:**
+- **Proíbe** texto defensivo dentro da peça: "não é milagre", "não
+  promete cura", "versão simplificada" — isso enfraquece a peça e
+  soa como desculpa.
+- **Permite** afirmar a função tradicional de cada elemento
+  ("arruda: limpeza e descarrego").
+- **Proíbe** diagnosticar a pessoa ("isso é energia parada") ou
+  prometer resultado na vida dela ("vai abrir seus caminhos",
+  "prosperidade", "cura"). Função da erva pode; efeito garantido
+  na pessoa, nunca.
 
 ## Construção
 

@@ -29,6 +29,19 @@ espiritual ou cura; TGA nunca promete lucro fácil; Comandante nunca
 promete emprego, renda ou domínio sem esforço. Criança fora de
 propaganda.
 
+Restrições por projeto:
+- **Toque de Axé:** `inimigo comum` é **proibido** — não existe
+  inimigo em conteúdo espiritual; no máximo estados ("a correria",
+  "o peso do dia"). `imperativo negativo` só na forma de cuidado
+  ("não toma banho de qualquer jeito"), nunca de ataque. **Regra de
+  ouro: nunca citar autor, livro ou casa/terreiro em conteúdo
+  público.**
+- **Obsidella:** ângulo principal é desejo/benefício; nada de
+  linguagem erótica na peça nem no prompt de geração — linguagem de
+  moda/desfile.
+- **Comandante/TGA:** imperativo negativo e inimigo comum (o jeito
+  errado, a ferramenta errada) são permitidos, sem fato falso.
+
 ## Entrada
 
 Post, anúncio ou gancho de referência (link/print/texto), ou só a
@@ -55,14 +68,33 @@ premissa. O que for exagero sai ou vira simulação marcada.
 Para cada projeto que fizer sentido, entregar ganchos prontos em
 ângulos diferentes, um por linha, sem rodeio:
 
-1. **Anti** — contra o jeito errado que todo mundo faz.
-2. **Custo de adiar** — o que a pessoa perde por mês/semana parada.
-3. **Prova e controle** — mostrar a prova e parar antes do clique
-   irreversível.
-4. **Número real** — dado verdadeiro e específico do Levy/projeto.
-5. **Sequência para não seguidores** — conteúdo feito para quem
-   nunca viu o perfil, sem depender de seguidor.
-6. **Pergunta que dói** — a pergunta específica que o público evita.
+1. **Anti** — nega a solução óbvia do nicho e troca pelo mecanismo
+   real. Ex.: "Você não precisa de 5 ferramentas novas. Precisa
+   parar de pedir pra IA do jeito errado." (Comandante, do gancho
+   001.)
+2. **Custo de adiar** — o que a pessoa perde, em tempo ou dinheiro
+   real dela, por semana/mês sem resolver. Nunca prazo inventado.
+   Ex.: o contador que perde as noites no fechamento do mês está
+   pagando o custo de adiar em horas de sono.
+3. **Prova e controle** — mostra o resultado E o ponto onde o
+   humano confere e aprova antes do passo irreversível. Na prática:
+   o antes/depois na tela + "ele prepara tudo e para antes do
+   clique; quem decide é você". Ex.: gancho 002 (Processa Já).
+4. **Número real** — um número verificável do próprio negócio abre
+   o gancho. Ex.: "170 contêineres importados por uma equipe de 3
+   pessoas" (TGA). Número sem fonte não entra.
+5. **Sequência para não seguidores** — série numerada em que cada
+   peça se sustenta sozinha para quem nunca viu o perfil e puxa a
+   próxima. Ex.: teste do Toque de Axé, 04–08/01/2027, 5 reels +
+   5 carrosséis.
+6. **Pergunta que dói** — a pergunta que nomeia a dor exata na
+   linguagem da pessoa. Ex.: "Fechamento do mês tomando suas
+   noites?" (anúncios do Comandante.)
+7. **Desejo/benefício** — a pessoa já vivendo o benefício, em cena
+   viva: como ela se sente, o que muda na cena. Sem promessa
+   verbal; a imagem mostra, a frase não garante. É o ângulo da
+   Obsidella: ela desfilando com a peça, sem texto por cima. Para
+   produto físico e sensorial, é o ângulo principal.
 
 Cada gancho vem com: frase, mecanismo usado, promessa que ele faz e
 como o conteúdo entrega essa promessa. Gancho que promete o que o
@@ -85,8 +117,34 @@ Antes de publicar ou gastar, fechar por escrito:
   1,5x.
 - **Teto**: tempo, itens ou verba máxima do teste. Nada de escalar
   no meio sem critério.
-- **Registro**: resultado entra na biblioteca de ganchos com
+- **Registro**: resultado entra em `registro-de-ganchos.md` com
   veredito testar de novo, guardar ou descartar.
+
+## Escolha de CTA (uma ação só por peça)
+
+- Produto à venda com link ativo → **link na bio / tocar no
+  produto**.
+- Oferta consultiva ou ticket alto → **chamar no direct**, e só se
+  existir fluxo real de atendimento atrás (quem atende, preço,
+  pagamento, prazo). Sem fluxo, esse CTA é proibido.
+- Conta crescendo ou série → **seguir**.
+- Conteúdo de referência (receita, guia, passo a passo) →
+  **salvar**.
+- Comentário com palavra-chave → **só com automação ativa** e
+  destino pronto. Sem automação, é CTA para o vazio.
+- Anúncio pago de trilha/captura → **link direto à captura**, nunca
+  "link na bio".
+
+## A ponte: gancho → roteiro → oferta → CTA → venda
+
+O gancho promete uma coisa específica → o roteiro entrega essa
+coisa (cruzar com Loop Honesto) → a oferta é o próximo passo
+natural daquela entrega → o CTA pede uma ação só, a da tabela
+acima → a venda acontece no destino (página, captura ou direct com
+fluxo). Gancho que promete o que o roteiro não entrega quebra a
+ponte na primeira junta.
+
+Registro de todos os ganchos: `registro-de-ganchos.md`, nesta pasta.
 
 ## Saída fixa
 

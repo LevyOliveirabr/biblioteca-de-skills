@@ -9,7 +9,7 @@ import os from 'node:os';
 import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
 
-const requireFromRemotion = createRequire('/home/hatch/workspace/teste-motion-design/package.json');
+const requireFromRemotion = createRequire(process.env.REMOTION_PROJETO || './package.json'); // pasta do projeto Remotion
 const WebSocket = requireFromRemotion('ws');
 
 const args = Object.fromEntries(process.argv.slice(2).reduce((acc, cur, i, arr) => {
@@ -26,7 +26,7 @@ const width = Number(args.width || 1080);
 const height = Number(args.height || 1920);
 const mode = args.mode || 'seek';
 const quality = Number(args.quality || 90);
-const chrome = args.chrome || '/home/hatch/workspace/teste-motion-design/node_modules/.remotion/chrome-headless-shell/158.0.8127.2-remotion-v3/linux64/chrome-headless-shell-linux64/chrome-headless-shell';
+const chrome = args.chrome || process.env.CHROME_HEADLESS; // caminho do chrome-headless-shell da sua instalação Remotion (variável CHROME_HEADLESS)
 const frames = Math.max(1, Math.round(duration * fps));
 
 const mime = {

@@ -8,6 +8,8 @@
   "Filé à parmegiana na airfryer" (21/12/2026).
 - **Status:** testada e **aprovada pelo Levy** em 21/12/2026 — o
   piloto passou nos 5 portões e o vídeo final de 60s foi entregue.
+  Número **SK07** atribuído pelo Levy em 21/12/2026; a casa dela
+  continua sendo a conversa Receitas em Vídeo.
 - **O que é:** pré-produção e direção de qualquer vídeo com IA —
   núcleo de 25 perguntas em 4 camadas (núcleo, padrão da casa,
   pacote de destino, módulo do tipo), portões de aprovação

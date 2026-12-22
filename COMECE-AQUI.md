@@ -54,7 +54,7 @@ Hoje são 10 skills aprovadas:
 9. **Ganchos que Param o Dedo** (`skills/ganchos-que-param-o-dedo`)
    — criar e testar gancho forte de anúncio e reel, com critério
    fechado antes de gastar.
-10. **Padrão Universal de Vídeo com IA** (`skills/padrao-universal-video-ia`)
+10. **Padrão Universal de Vídeo com IA — SK07** (`skills/padrao-universal-video-ia`)
     — planejar qualquer vídeo com IA antes de gerar: 25 perguntas,
     cena mais difícil primeiro e aprovações por etapa.
 

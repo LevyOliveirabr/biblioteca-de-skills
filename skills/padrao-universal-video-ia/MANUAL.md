@@ -139,7 +139,7 @@ Regra de bolso: se a pergunta serve para todo vídeo, é núcleo. Se só muda qu
 
 *Tipos mistos: um tipo principal + no máximo um módulo secundário.*
 
-### As 3 travadas de cada módulo (PROPOSTA — aguardando aprovação do Levy)
+### As 3 travadas de cada módulo (APROVADAS pelo Levy em 22/12/2026)
 
 - **Receita:** (1) estado da comida em cada etapa; (2) receita executável de verdade, com quantidades/tempos batendo com a legenda; (3) som-chave de cada cena.
 - **Comercial de produto com modelo (Obsidella):** (1) foto oficial do produto e fidelidade dele em cena (a peça é a estrela; a modelo é coadjuvante); (2) o que pode ser afirmado sobre o produto — nada além do real; (3) cena viva de desejo (ela usando de verdade), nunca foto de fornecedor nem linguagem erótica — linguagem de moda/desfile.
@@ -156,7 +156,7 @@ Regra de bolso: se a pergunta serve para todo vídeo, é núcleo. Se só muda qu
 3. **O operador só vê o que se aplica** ao tipo do vídeo.
 4. **Sem resposta em branco:** resposta, "padrão da casa", "herdado da referência" ou "não tem".
 5. **Card nunca começa vazio:** parte do último aprovado do mesmo tipo.
-6. **Três perguntas travadas por tipo:** as que nunca se responde no automático. As travadas de cada módulo estão reunidas ao fim da seção 7 — marcadas como PROPOSTA até o Levy aprovar.
+6. **Três perguntas travadas por tipo:** as que nunca se responde no automático. As travadas de cada módulo estão reunidas ao fim da seção 7 — aprovadas pelo Levy em 22/12/2026.
 7. **Uma pergunta, uma decisão.**
 
 ## 9. Como o padrão melhora com o tempo (sem virar bagunça)
